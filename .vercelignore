@@ -1,0 +1,7 @@
+node_modules
+whatsapp-gateway
+data
+.env
+.env.*
+ADMIN-LOGIN.txt
+verify

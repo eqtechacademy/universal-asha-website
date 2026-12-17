@@ -1,0 +1,15 @@
+
+
+.env
+.env*
+.env.fake
+.env.local
+.vercel
+.vercel
+ADMIN-LOGIN.txt
+data
+node_modules
+verify
+whatsapp-gateway/data
+whatsapp-gateway/node_modules
+!.env.example

@@ -1,0 +1,19 @@
+{
+  "name": "universal-villa-site",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "wa": "node --env-file-if-exists=.env whatsapp-gateway/index.ts",
+    "wa:fake": "node --env-file-if-exists=.env --env-file-if-exists=.env.fake whatsapp-gateway/index.ts"
+  },
+  "dependencies": {
+    "@vercel/functions": "^4.0.3",
+    "express": "^5.1.0",
+    "pg": "^8.23.1"
+  }
+}

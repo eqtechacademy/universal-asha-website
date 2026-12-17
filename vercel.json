@@ -1,0 +1,5 @@
+{
+  "framework": "express",
+  "functions": { "server.js": { "includeFiles": "public/**", "maxDuration": 60 } },
+  "regions": ["sin1"]
+}

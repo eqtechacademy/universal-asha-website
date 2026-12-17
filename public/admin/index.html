@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin · Universal Trading Co LLP</title><meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css"></head><body>
+<div id="login" hidden><form id="loginForm" class="login-card">
+  <img src="/favicon.svg" width="56" height="56" alt=""><h1>Admin sign in</h1>
+  <label>Username<input name="username" autocomplete="username" required></label>
+  <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+  <button class="btn primary">Sign in</button><p class="err" id="loginErr" role="alert"></p></form></div>
+<div id="app" hidden>
+  <aside class="side"><div class="logo"><img src="/favicon.svg" width="36" height="36" alt=""><span>Universal<small>Admin portal</small></span></div>
+    <nav id="tabs"><button data-t="dash" class="on">Dashboard</button><button data-t="leads">Leads</button><button data-t="services">Services</button><button data-t="locations">Locations</button><button data-t="whatsapp">WhatsApp</button><button data-t="settings">Settings</button></nav>
+    <div class="side-foot"><a href="/" target="_blank" rel="noopener">View website ↗</a><button id="logout" class="link">Sign out</button></div></aside>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="dlg"></dialog><div id="toast" role="status" aria-live="polite"></div>
+<script src="admin.js"></script></body></html>
